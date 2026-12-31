@@ -24,7 +24,7 @@ import { LinkCard } from '@astrojs/starlight/components';
   <LinkCard
   title="00 · 书籍"
   description="阅读记录、理论整理、作者思想与书籍研究。"
-  href="/notes/00_books/"
+  href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/notes/00_books/`}
 />
   <Card title="01 · 心理学" icon="brain">
     人格心理学、认知心理学、依恋理论与行为研究。

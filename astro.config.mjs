@@ -6,6 +6,8 @@ import starlightSiteGraph from 'starlight-site-graph';
 
 // https://astro.build/config
 export default defineConfig({
+	site: 'https://mubai-gl.github.io',
+    base: '/MubaiPages',
 	integrations: [
 		starlight({
 			title: '木白说 · 知识库',
