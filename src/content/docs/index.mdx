@@ -14,17 +14,18 @@ hero:
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+import { LinkCard } from '@astrojs/starlight/components';
 
 ## 探索知识领域
 
 这里记录我的阅读、研究、思考与实践。
 
 <CardGrid>
-  <Card title="00 · 书籍" icon="open-book">
-    阅读记录、理论整理、作者思想与书籍研究。
-
-    **阅读 · 理论 · 思想**
-  </Card>
+  <LinkCard
+  title="00 · 书籍"
+  description="阅读记录、理论整理、作者思想与书籍研究。"
+  href="/notes/00_books/"
+/>
   <Card title="01 · 心理学" icon="brain">
     人格心理学、认知心理学、依恋理论与行为研究。
 
